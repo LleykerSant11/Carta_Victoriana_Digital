@@ -1,0 +1,8 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fdf6e3;
+    color: #333333;
+    margin: 40px;
+    line-height: 1.6;
+    display: flex;
+}
